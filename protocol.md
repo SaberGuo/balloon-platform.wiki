@@ -75,7 +75,7 @@
 	method: 'push_param',
 	config: {
 		'$user_define_key_name': {
-			port: 'AD1',
+			name: 'AD1',
 			unit: 'x',
 			type: 'temperature',
 			desc: '30dep temperature',
@@ -83,7 +83,7 @@
 			min_v: 0
 		},
 		'$user_define_key_name': {
-			port: 'AD2',
+			name: 'AD2',
 			unit: 'x',
 			type: 'temperature',
 			desc: '30dep temperature',
@@ -92,12 +92,7 @@
 		},
 		...
 	},
-	control: {
-		'img_capture_invl': '* * * * *'// 与crontab的配置格式相同,
-		'img_upload_invl': '* * * * *',
-		'data_capture_invl': '* * * * *',
-		'data_upload_invl': '* * * * *'
-	},
+	
 	ts: 1479798416
 }
 ```
@@ -115,7 +110,7 @@
 	device_id: 'xxxxxx',
 	device_config_id: 'xxxxxx',
 	method: 'push_image',
-	key: 'xxxxxx',
+	key: 'image',
 	size: 2048,
 	acquisition_time: 1479798416
 }
