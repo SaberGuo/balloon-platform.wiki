@@ -36,4 +36,4 @@ php artisan add:user user_name user_name@email.com password //设置用户
 管理员可添加设备，更改设备config，浏览数据等；用户只可以浏览数据
 
 5、 数据上传
-数据上传为tcp协议,端口为7801-7804
+数据上传为tcp协议,端口为7801-7804，协议参见[protocol](./protocol)
