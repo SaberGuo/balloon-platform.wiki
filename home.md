@@ -30,7 +30,7 @@ npm install
 src目录下执行
 ```
 php artisan migrate //迁移数据库
-php artisan make:admin //设置管理员
+php artisan make:admin //设置管理员 用户email admin@dgbuaa.net 密码password
 php artisan add:user user_name user_name@email.com password //设置用户
 ```
 管理员可添加设备，更改设备config，浏览数据等；用户只可以浏览数据
