@@ -1,29 +1,12 @@
-##基本需求
+## 基本需求
 1. 数据上传
 2. 获取配置文件
 3. 图片上传
 4. 设备信息更新
 
-##基本格式与交互逻辑
-###采集数据上传格式
+## 基本格式与交互逻辑
+### 采集数据上传格式
 * 采集器发送
-```
-{
-	device_id: 'xxxxxx',
-	device_config_id: 'xxxxxx',
-	method: 'push_data_size',
-	size: 2048
-}
-```
-* 服务器回复
-```
-{
-	device_id: 'xxxxxx',
-	method: 'push_data_ready'
-	ts: 1479798416
-}
-```
-* 采集器发送数据，超过1024分为多包发送
 ```
 {
 	device_id: 'xxxxxx',
